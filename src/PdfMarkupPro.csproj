@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>PdfMarkupPro</AssemblyName>
+    <RootNamespace>PdfMarkupPro</RootNamespace>
+    <Product>D.Orlo's PDF Markup Pro</Product>
+    <AssemblyTitle>D.Orlo's PDF Markup Pro</AssemblyTitle>
+    <Company>D.Orlo</Company>
+    <Copyright>Copyright © 2026 D.Orlo</Copyright>
+    <Version>1.0.0</Version>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\app.ico" />
+    <Resource Include="Assets\app.png" />
+    <!-- Bundled fonts: matching fonts and icon fonts. Windows fonts are never bundled. -->
+    <Resource Include="Fonts\**\*.ttf" />
+    <EmbeddedResource Include="Fonts\fonts.json" LogicalName="fonts.json" />
+    <EmbeddedResource Include="Licenses\ALL-LICENSES.txt" LogicalName="licenses.txt" />
+    <EmbeddedResource Include="Fonts\icons\*.json" LogicalName="icons.%(Filename).json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="bblanchon.PDFium.Win32" Version="161.0.8206" />
+  </ItemGroup>
+
+</Project>

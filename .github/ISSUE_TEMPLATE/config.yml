@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Ask a question / get help
+    url: https://github.com/DAVIDMO-ArchITech/DOrlos-PDF-Markup-Pro/discussions/categories/q-a
+    about: Questions about using the app go in Discussions
+  - name: 💡 Suggest a feature
+    url: https://github.com/DAVIDMO-ArchITech/DOrlos-PDF-Markup-Pro/discussions/categories/ideas
+    about: Share and vote on ideas in Discussions

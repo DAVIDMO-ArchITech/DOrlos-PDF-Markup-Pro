@@ -1,0 +1,839 @@
+{
+ "families": [
+  {
+   "family": "Source Sans 3",
+   "category": "Sans",
+   "matches": [
+    "myriad",
+    "myriadpro",
+    "myriadset",
+    "frutiger",
+    "frutigerlt",
+    "segoeui"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/sourcesans3",
+   "files": {
+    "regular": "text/SourceSans3-Regular.ttf",
+    "bold": "text/SourceSans3-Bold.ttf",
+    "italic": "text/SourceSans3-Italic.ttf",
+    "bolditalic": "text/SourceSans3-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/SourceSans3.txt"
+  },
+  {
+   "family": "Source Serif 4",
+   "category": "Serif",
+   "matches": [
+    "minion",
+    "minionpro",
+    "utopia",
+    "adobetextpro"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/sourceserif4",
+   "files": {
+    "regular": "text/SourceSerif4-Regular.ttf",
+    "bold": "text/SourceSerif4-Bold.ttf",
+    "italic": "text/SourceSerif4-Italic.ttf",
+    "bolditalic": "text/SourceSerif4-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/SourceSerif4.txt"
+  },
+  {
+   "family": "EB Garamond",
+   "category": "Serif",
+   "matches": [
+    "garamond",
+    "agaramond",
+    "agaramondpro",
+    "adobegaramond",
+    "adobegaramondpro",
+    "garamondpremrpro",
+    "itcgaramond",
+    "sabon",
+    "stempelgaramond"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ebgaramond",
+   "files": {
+    "regular": "text/EBGaramond-Regular.ttf",
+    "bold": "text/EBGaramond-Bold.ttf",
+    "italic": "text/EBGaramond-Italic.ttf",
+    "bolditalic": "text/EBGaramond-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/EBGaramond.txt"
+  },
+  {
+   "family": "Libre Baskerville",
+   "category": "Serif",
+   "matches": [
+    "baskerville",
+    "baskervillemt",
+    "newbaskerville",
+    "itcnewbaskerville",
+    "baskervilleoldface"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/librebaskerville",
+   "files": {
+    "regular": "text/LibreBaskerville-Regular.ttf",
+    "bold": "text/LibreBaskerville-Bold.ttf",
+    "italic": "text/LibreBaskerville-Italic.ttf",
+    "bolditalic": "text/LibreBaskerville-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/LibreBaskerville.txt"
+  },
+  {
+   "family": "Libre Caslon Text",
+   "category": "Serif",
+   "matches": [
+    "caslon",
+    "adobecaslon",
+    "adobecaslonpro",
+    "acaslonpro",
+    "bigcaslon"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/librecaslontext",
+   "files": {
+    "regular": "text/LibreCaslonText-Regular.ttf",
+    "bold": "text/LibreCaslonText-Bold.ttf",
+    "italic": "text/LibreCaslonText-Italic.ttf",
+    "bolditalic": "text/LibreCaslonText-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/LibreCaslonText.txt"
+  },
+  {
+   "family": "Libre Bodoni",
+   "category": "Serif",
+   "matches": [
+    "bodoni",
+    "bodonimt",
+    "bodoni72",
+    "bauerbodoni"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/librebodoni",
+   "files": {
+    "regular": "text/LibreBodoni-Regular.ttf",
+    "bold": "text/LibreBodoni-Bold.ttf",
+    "italic": "text/LibreBodoni-Italic.ttf",
+    "bolditalic": "text/LibreBodoni-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/LibreBodoni.txt"
+  },
+  {
+   "family": "Playfair Display",
+   "category": "Serif",
+   "matches": [
+    "didot",
+    "hoeflertext",
+    "bodonims"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/playfairdisplay",
+   "files": {
+    "regular": "text/PlayfairDisplay-Regular.ttf",
+    "bold": "text/PlayfairDisplay-Bold.ttf",
+    "italic": "text/PlayfairDisplay-Italic.ttf",
+    "bolditalic": "text/PlayfairDisplay-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/PlayfairDisplay.txt"
+  },
+  {
+   "family": "PT Serif",
+   "category": "Serif",
+   "matches": [
+    "ptserif",
+    "charter",
+    "bitstreamcharter"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ptserif",
+   "files": {
+    "regular": "text/PTSerif-Regular.ttf",
+    "bold": "text/PTSerif-Bold.ttf",
+    "italic": "text/PTSerif-Italic.ttf",
+    "bolditalic": "text/PTSerif-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/PTSerif.txt"
+  },
+  {
+   "family": "Noto Serif",
+   "category": "Serif",
+   "matches": [
+    "notoserif",
+    "droidserif",
+    "dejavuserif"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notoserif",
+   "files": {
+    "regular": "text/NotoSerif-Regular.ttf",
+    "bold": "text/NotoSerif-Bold.ttf",
+    "italic": "text/NotoSerif-Italic.ttf",
+    "bolditalic": "text/NotoSerif-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/NotoSerif.txt"
+  },
+  {
+   "family": "IBM Plex Serif",
+   "category": "Serif",
+   "matches": [
+    "ibmplexserif"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexserif",
+   "files": {
+    "regular": "text/IBMPlexSerif-Regular.ttf",
+    "bold": "text/IBMPlexSerif-Bold.ttf",
+    "italic": "text/IBMPlexSerif-Italic.ttf",
+    "bolditalic": "text/IBMPlexSerif-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/IBMPlexSerif.txt"
+  },
+  {
+   "family": "Roboto Slab",
+   "category": "Serif",
+   "matches": [
+    "robotoslab",
+    "rockwell",
+    "memphis",
+    "clarendon",
+    "museoslab"
+   ],
+   "license": "Apache-2.0",
+   "source": "https://github.com/google/fonts/tree/main/apache/robotoslab",
+   "files": {
+    "regular": "text/RobotoSlab-Regular.ttf",
+    "bold": "text/RobotoSlab-Bold.ttf"
+   },
+   "licenseFile": "licenses/RobotoSlab.txt"
+  },
+  {
+   "family": "Jost",
+   "category": "Sans",
+   "matches": [
+    "futura",
+    "futurapt",
+    "futurabt",
+    "futurastd",
+    "centurygothic",
+    "avantgarde",
+    "itcavantgarde",
+    "avantgardegothic"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/jost",
+   "files": {
+    "regular": "text/Jost-Regular.ttf",
+    "bold": "text/Jost-Bold.ttf",
+    "italic": "text/Jost-Italic.ttf",
+    "bolditalic": "text/Jost-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/Jost.txt"
+  },
+  {
+   "family": "Libre Franklin",
+   "category": "Sans",
+   "matches": [
+    "franklingothic",
+    "franklingothicbook",
+    "franklingothicdemi",
+    "itcfranklingothic",
+    "franklingothicstd"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/librefranklin",
+   "files": {
+    "regular": "text/LibreFranklin-Regular.ttf",
+    "bold": "text/LibreFranklin-Bold.ttf",
+    "italic": "text/LibreFranklin-Italic.ttf",
+    "bolditalic": "text/LibreFranklin-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/LibreFranklin.txt"
+  },
+  {
+   "family": "Archivo Narrow",
+   "category": "Sans",
+   "matches": [
+    "arialnarrow",
+    "helveticanarrow",
+    "helveticacondensed",
+    "helveticaneuecondensed",
+    "universcondensed"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/archivonarrow",
+   "files": {
+    "regular": "text/ArchivoNarrow-Regular.ttf",
+    "bold": "text/ArchivoNarrow-Bold.ttf",
+    "italic": "text/ArchivoNarrow-Italic.ttf",
+    "bolditalic": "text/ArchivoNarrow-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/ArchivoNarrow.txt"
+  },
+  {
+   "family": "Cabin",
+   "category": "Sans",
+   "matches": [
+    "gillsans",
+    "gillsansmt",
+    "gillsansstd",
+    "johnston"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/cabin",
+   "files": {
+    "regular": "text/Cabin-Regular.ttf",
+    "bold": "text/Cabin-Bold.ttf",
+    "italic": "text/Cabin-Italic.ttf",
+    "bolditalic": "text/Cabin-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/Cabin.txt"
+  },
+  {
+   "family": "Roboto",
+   "category": "Sans",
+   "matches": [
+    "roboto",
+    "univers",
+    "akzidenzgrotesk"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/roboto",
+   "files": {
+    "regular": "text/Roboto-Regular.ttf",
+    "bold": "text/Roboto-Bold.ttf",
+    "italic": "text/Roboto-Italic.ttf",
+    "bolditalic": "text/Roboto-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/Roboto.txt"
+  },
+  {
+   "family": "Open Sans",
+   "category": "Sans",
+   "matches": [
+    "opensans",
+    "droidsans"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/opensans",
+   "files": {
+    "regular": "text/OpenSans-Regular.ttf",
+    "bold": "text/OpenSans-Bold.ttf",
+    "italic": "text/OpenSans-Italic.ttf",
+    "bolditalic": "text/OpenSans-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/OpenSans.txt"
+  },
+  {
+   "family": "Lato",
+   "category": "Sans",
+   "matches": [
+    "lato"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/lato",
+   "files": {
+    "regular": "text/Lato-Regular.ttf",
+    "bold": "text/Lato-Bold.ttf",
+    "italic": "text/Lato-Italic.ttf",
+    "bolditalic": "text/Lato-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/Lato.txt"
+  },
+  {
+   "family": "Montserrat",
+   "category": "Sans",
+   "matches": [
+    "montserrat",
+    "gotham",
+    "proximanova"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/montserrat",
+   "files": {
+    "regular": "text/Montserrat-Regular.ttf",
+    "bold": "text/Montserrat-Bold.ttf",
+    "italic": "text/Montserrat-Italic.ttf",
+    "bolditalic": "text/Montserrat-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/Montserrat.txt"
+  },
+  {
+   "family": "Poppins",
+   "category": "Sans",
+   "matches": [
+    "poppins",
+    "brandongrotesque"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/poppins",
+   "files": {
+    "regular": "text/Poppins-Regular.ttf",
+    "bold": "text/Poppins-Bold.ttf",
+    "italic": "text/Poppins-Italic.ttf",
+    "bolditalic": "text/Poppins-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/Poppins.txt"
+  },
+  {
+   "family": "Inter",
+   "category": "Sans",
+   "matches": [
+    "inter",
+    "sfpro",
+    "sfprotext",
+    "sfprodisplay",
+    "sfui",
+    "sfuitext",
+    "sfns",
+    "helveticaneue"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/inter",
+   "files": {
+    "regular": "text/Inter-Regular.ttf",
+    "bold": "text/Inter-Bold.ttf",
+    "italic": "text/Inter-Italic.ttf",
+    "bolditalic": "text/Inter-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/Inter.txt"
+  },
+  {
+   "family": "Nunito Sans",
+   "category": "Sans",
+   "matches": [
+    "nunitosans",
+    "avenir",
+    "avenirnext",
+    "avenirnextltpro",
+    "avenirlt"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/nunitosans",
+   "files": {
+    "regular": "text/NunitoSans-Regular.ttf",
+    "bold": "text/NunitoSans-Bold.ttf",
+    "italic": "text/NunitoSans-Italic.ttf",
+    "bolditalic": "text/NunitoSans-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/NunitoSans.txt"
+  },
+  {
+   "family": "PT Sans",
+   "category": "Sans",
+   "matches": [
+    "ptsans",
+    "myriadweb"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ptsans",
+   "files": {
+    "regular": "text/PTSans-Regular.ttf",
+    "bold": "text/PTSans-Bold.ttf",
+    "italic": "text/PTSans-Italic.ttf",
+    "bolditalic": "text/PTSans-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/PTSans.txt"
+  },
+  {
+   "family": "Raleway",
+   "category": "Sans",
+   "matches": [
+    "raleway"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/raleway",
+   "files": {
+    "regular": "text/Raleway-Regular.ttf",
+    "bold": "text/Raleway-Bold.ttf",
+    "italic": "text/Raleway-Italic.ttf",
+    "bolditalic": "text/Raleway-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/Raleway.txt"
+  },
+  {
+   "family": "Work Sans",
+   "category": "Sans",
+   "matches": [
+    "worksans"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/worksans",
+   "files": {
+    "regular": "text/WorkSans-Regular.ttf",
+    "bold": "text/WorkSans-Bold.ttf",
+    "italic": "text/WorkSans-Italic.ttf",
+    "bolditalic": "text/WorkSans-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/WorkSans.txt"
+  },
+  {
+   "family": "Fira Sans",
+   "category": "Sans",
+   "matches": [
+    "firasans",
+    "metaplus",
+    "ffmeta",
+    "ffmetapro"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/firasans",
+   "files": {
+    "regular": "text/FiraSans-Regular.ttf",
+    "bold": "text/FiraSans-Bold.ttf",
+    "italic": "text/FiraSans-Italic.ttf",
+    "bolditalic": "text/FiraSans-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/FiraSans.txt"
+  },
+  {
+   "family": "IBM Plex Sans",
+   "category": "Sans",
+   "matches": [
+    "ibmplexsans"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexsans",
+   "files": {
+    "regular": "text/IBMPlexSans-Regular.ttf",
+    "bold": "text/IBMPlexSans-Bold.ttf",
+    "italic": "text/IBMPlexSans-Italic.ttf",
+    "bolditalic": "text/IBMPlexSans-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/IBMPlexSans.txt"
+  },
+  {
+   "family": "DM Sans",
+   "category": "Sans",
+   "matches": [
+    "dmsans"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/dmsans",
+   "files": {
+    "regular": "text/DMSans-Regular.ttf",
+    "bold": "text/DMSans-Bold.ttf",
+    "italic": "text/DMSans-Italic.ttf",
+    "bolditalic": "text/DMSans-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/DMSans.txt"
+  },
+  {
+   "family": "Noto Sans",
+   "category": "Sans",
+   "matches": [
+    "notosans",
+    "dejavusans",
+    "verasans",
+    "bitstreamverasans",
+    "liberationsans"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notosans",
+   "files": {
+    "regular": "text/NotoSans-Regular.ttf",
+    "bold": "text/NotoSans-Bold.ttf",
+    "italic": "text/NotoSans-Italic.ttf",
+    "bolditalic": "text/NotoSans-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/NotoSans.txt"
+  },
+  {
+   "family": "Oswald",
+   "category": "Sans",
+   "matches": [
+    "oswald",
+    "bebas",
+    "bebasneue",
+    "leaguegothic",
+    "alternategothic",
+    "tradegothic"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/oswald",
+   "files": {
+    "regular": "text/Oswald-Regular.ttf",
+    "bold": "text/Oswald-Bold.ttf"
+   },
+   "licenseFile": "licenses/Oswald.txt"
+  },
+  {
+   "family": "IBM Plex Mono",
+   "category": "Mono",
+   "matches": [
+    "ibmplexmono"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexmono",
+   "files": {
+    "regular": "text/IBMPlexMono-Regular.ttf",
+    "bold": "text/IBMPlexMono-Bold.ttf",
+    "italic": "text/IBMPlexMono-Italic.ttf",
+    "bolditalic": "text/IBMPlexMono-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/IBMPlexMono.txt"
+  },
+  {
+   "family": "JetBrains Mono",
+   "category": "Mono",
+   "matches": [
+    "jetbrainsmono",
+    "menlo",
+    "monaco",
+    "sfmono",
+    "dejavusansmono",
+    "sourcecodepro",
+    "andalemono"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/jetbrainsmono",
+   "files": {
+    "regular": "text/JetBrainsMono-Regular.ttf",
+    "bold": "text/JetBrainsMono-Bold.ttf",
+    "italic": "text/JetBrainsMono-Italic.ttf",
+    "bolditalic": "text/JetBrainsMono-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/JetBrainsMono.txt"
+  },
+  {
+   "family": "Courier Prime",
+   "category": "Mono",
+   "matches": [
+    "courierprime",
+    "courierfinaldraft",
+    "americantypewriter"
+   ],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/courierprime",
+   "files": {
+    "regular": "text/CourierPrime-Regular.ttf",
+    "bold": "text/CourierPrime-Bold.ttf",
+    "italic": "text/CourierPrime-Italic.ttf",
+    "bolditalic": "text/CourierPrime-BoldItalic.ttf"
+   },
+   "licenseFile": "licenses/CourierPrime.txt"
+  },
+  {
+   "family": "Dancing Script",
+   "category": "Script",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/dancingscript",
+   "files": {
+    "regular": "text/DancingScript-Regular.ttf"
+   },
+   "licenseFile": "licenses/DancingScript.txt"
+  },
+  {
+   "family": "Great Vibes",
+   "category": "Script",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/greatvibes",
+   "files": {
+    "regular": "text/GreatVibes-Regular.ttf"
+   },
+   "licenseFile": "licenses/GreatVibes.txt"
+  },
+  {
+   "family": "Caveat",
+   "category": "Script",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/caveat",
+   "files": {
+    "regular": "text/Caveat-Regular.ttf"
+   },
+   "licenseFile": "licenses/Caveat.txt"
+  },
+  {
+   "family": "Pacifico",
+   "category": "Script",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/pacifico",
+   "files": {
+    "regular": "text/Pacifico-Regular.ttf"
+   },
+   "licenseFile": "licenses/Pacifico.txt"
+  },
+  {
+   "family": "Satisfy",
+   "category": "Script",
+   "matches": [],
+   "license": "Apache-2.0",
+   "source": "https://github.com/google/fonts/tree/main/apache/satisfy",
+   "files": {
+    "regular": "text/Satisfy-Regular.ttf"
+   },
+   "licenseFile": "licenses/Satisfy.txt"
+  },
+  {
+   "family": "Sacramento",
+   "category": "Script",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/sacramento",
+   "files": {
+    "regular": "text/Sacramento-Regular.ttf"
+   },
+   "licenseFile": "licenses/Sacramento.txt"
+  },
+  {
+   "family": "Allura",
+   "category": "Script",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/allura",
+   "files": {
+    "regular": "text/Allura-Regular.ttf"
+   },
+   "licenseFile": "licenses/Allura.txt"
+  },
+  {
+   "family": "Alex Brush",
+   "category": "Script",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/alexbrush",
+   "files": {
+    "regular": "text/AlexBrush-Regular.ttf"
+   },
+   "licenseFile": "licenses/AlexBrush.txt"
+  },
+  {
+   "family": "Homemade Apple",
+   "category": "Script",
+   "matches": [],
+   "license": "Apache-2.0",
+   "source": "https://github.com/google/fonts/tree/main/apache/homemadeapple",
+   "files": {
+    "regular": "text/HomemadeApple-Regular.ttf"
+   },
+   "licenseFile": "licenses/HomemadeApple.txt"
+  },
+  {
+   "family": "Indie Flower",
+   "category": "Script",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/indieflower",
+   "files": {
+    "regular": "text/IndieFlower-Regular.ttf"
+   },
+   "licenseFile": "licenses/IndieFlower.txt"
+  },
+  {
+   "family": "Permanent Marker",
+   "category": "Script",
+   "matches": [],
+   "license": "Apache-2.0",
+   "source": "https://github.com/google/fonts/tree/main/apache/permanentmarker",
+   "files": {
+    "regular": "text/PermanentMarker-Regular.ttf"
+   },
+   "licenseFile": "licenses/PermanentMarker.txt"
+  },
+  {
+   "family": "Libre Barcode 39",
+   "category": "Barcode",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/librebarcode39",
+   "files": {
+    "regular": "text/LibreBarcode39-Regular.ttf"
+   },
+   "licenseFile": "licenses/LibreBarcode39.txt"
+  },
+  {
+   "family": "Libre Barcode 39 Text",
+   "category": "Barcode",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/librebarcode39text",
+   "files": {
+    "regular": "text/LibreBarcode39Text-Regular.ttf"
+   },
+   "licenseFile": "licenses/LibreBarcode39Text.txt"
+  },
+  {
+   "family": "Libre Barcode 128",
+   "category": "Barcode",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/librebarcode128",
+   "files": {
+    "regular": "text/LibreBarcode128-Regular.ttf"
+   },
+   "licenseFile": "licenses/LibreBarcode128.txt"
+  },
+  {
+   "family": "Libre Barcode 128 Text",
+   "category": "Barcode",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/librebarcode128text",
+   "files": {
+    "regular": "text/LibreBarcode128Text-Regular.ttf"
+   },
+   "licenseFile": "licenses/LibreBarcode128Text.txt"
+  },
+  {
+   "family": "Libre Barcode EAN13 Text",
+   "category": "Barcode",
+   "matches": [],
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/librebarcodeean13text",
+   "files": {
+    "regular": "text/LibreBarcodeEAN13Text-Regular.ttf"
+   },
+   "licenseFile": "licenses/LibreBarcodeEAN13Text.txt"
+  }
+ ],
+ "iconSets": [
+  {
+   "key": "fontawesome-solid",
+   "title": "Font Awesome (solid)",
+   "file": "icons/fontawesome-solid.json"
+  },
+  {
+   "key": "fontawesome-regular",
+   "title": "Font Awesome (outline)",
+   "file": "icons/fontawesome-regular.json"
+  },
+  {
+   "key": "material",
+   "title": "Material Icons",
+   "file": "icons/material.json"
+  },
+  {
+   "key": "tabler",
+   "title": "Tabler Icons",
+   "file": "icons/tabler.json"
+  },
+  {
+   "key": "phosphor",
+   "title": "Phosphor",
+   "file": "icons/phosphor.json"
+  },
+  {
+   "key": "phosphor-fill",
+   "title": "Phosphor (filled)",
+   "file": "icons/phosphor-fill.json"
+  },
+  {
+   "key": "bootstrap",
+   "title": "Bootstrap Icons",
+   "file": "icons/bootstrap.json"
+  },
+  {
+   "key": "lucide",
+   "title": "Lucide",
+   "file": "icons/lucide.json"
+  }
+ ]
+}
