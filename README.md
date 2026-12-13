@@ -96,6 +96,37 @@ Press `F1` in the app for all keyboard shortcuts.
 
 `Ctrl+O` open · `Ctrl+S` save · `Ctrl+Shift+S` save as · `Ctrl+P` print · `Ctrl+Z` / `Ctrl+Y` undo / redo · `Ctrl+F` find · `F3` next result · `Ctrl+C` / `Ctrl+V` copy text / paste a picture or text · `Delete` delete selected · `Ctrl` + wheel zoom · `Ctrl+0` fit page · `Ctrl+1` actual size · `Ctrl+2` fit width · `Ctrl+G` go to page · `Ctrl+W` close tab · `Ctrl+Tab` next tab
 
+## How it compares
+
+Compared in December 2026 against each product's current version and published pricing. "Paid" means that feature needs the paid edition.
+
+| | **PDF Markup Pro 1.0** | Adobe Acrobat Pro<br><sub>(2026 subscription)</sub> | Foxit PDF Editor 14<br><sub>(2026.x)</sub> | PDF-XChange Editor 10<br><sub>(free / Plus)</sub> | PDF24 Creator 11<br><sub>(free)</sub> | Online PDF sites |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Price | **Free** | ~$240/yr (annual plan, cancellation fee) | $129.99/yr or $209.99 one-time | Free; Plus is a one-time licence | Free | Free with limits, or monthly |
+| Edit existing text | ✅ in the PDF's own font | ✅ | ✅ | ✅ | Basic | Some |
+| Look-alike fonts bundled for matching | ✅ 49 families, 120+ fonts matched | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Move, resize, delete pictures and shapes | ✅ | ✅ | ✅ | ✅ | Basic | Some |
+| White-out matched to page background | ✅ | Manual | Manual | Manual | Manual | Some |
+| True redaction (removes the content) | ✅ | ✅ | ✅ | Paid | ✅ | Some |
+| Find & redact (emails, phones, card numbers…) | ✅ | ✅ | Paid (Editor+) | Paid | ❌ | ❌ |
+| Highlight, notes, shapes, arrows, clouds | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Stamps and saved signatures | ✅ | ✅ | ✅ | ✅ | Basic | ✅ |
+| Icon library to stamp on pages | ✅ 17,000 icons | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Saved tool styles / presets | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Page thumbnails: reorder, turn, insert, delete | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| OCR for scanned pages | ✅ (Windows OCR) | ✅ | ✅ | ✅ (better engine Paid) | ✅ | Some |
+| Fillable form designer | ❌ planned | ✅ | ✅ | Paid | ❌ | Some |
+| Convert to Word / Excel | ❌ | ✅ | ✅ | Paid | ✅ | ✅ |
+| E-signature requests, cloud sharing | ❌ | ✅ | ✅ | ❌ | ❌ | Some |
+| AI assistant | ❌ (on purpose) | Higher tier | Paid (Editor+) | Paid | ❌ | Some |
+| No watermark on saved files | ✅ | ✅ | ✅ | ❌ when free version uses paid tools | ✅ | Some add one |
+| No account or sign-in | ✅ | ❌ Adobe ID | ❌ for subscriptions | ✅ | ✅ | Account for more |
+| Your files stay on your PC | ✅ | ✅ (cloud optional) | ✅ (cloud optional) | ✅ | ✅ | ❌ uploaded |
+| No installer, portable | ✅ one .exe | ❌ | ❌ | ❌ | ❌ | Browser |
+| Open source | ✅ ([MIT](LICENSE)) | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+> **Honest note:** the paid editors do more than this app: fillable form design, converting to Word and Excel, comparing two versions of a PDF, e-signature workflows, cloud sharing, and many years of handling unusual PDFs. If you need those every day, they're worth paying for. For editing, marking up, redacting and signing PDFs, you shouldn't have to pay a subscription or upload your documents. Prices and features are from each vendor's site and reviews at the time of writing and may have changed; corrections are welcome in [Discussions](https://github.com/DAVIDMO-ArchITech/DOrlos-PDF-Markup-Pro/discussions).
+
 ## What we fixed from other PDF editors
 
 Before building this, we read what people praise in the best-known PDF editors, and what they complain about. The full notes are in [docs/RESEARCH.md](docs/RESEARCH.md). In short:
