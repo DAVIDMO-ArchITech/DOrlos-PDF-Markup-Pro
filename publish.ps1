@@ -21,6 +21,10 @@ if ($LASTEXITCODE -ne 0) { throw "dotnet publish failed" }
 
 New-Item -ItemType Directory .\dist | Out-Null
 Copy-Item .\publish\PdfMarkupPro.exe ".\dist\$name.exe"
+$iscc = Join-Path $env:LOCALAPPDATA 'Programs\Inno Setup 6\ISCC.exe'
+if (-not (Test-Path $iscc)) { throw "Inno Setup compiler not found: $iscc" }
+& $iscc "/DAppVersion=$version" .\installer.iss
+if ($LASTEXITCODE -ne 0) { throw "Inno Setup build failed" }
 $stage = Join-Path $env:TEMP $name
 Remove-Item $stage -Recurse -Force -ErrorAction SilentlyContinue
 New-Item -ItemType Directory $stage | Out-Null
